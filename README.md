@@ -1,4 +1,3 @@
-<img width="1850" height="850" alt="image" src="https://github.com/user-attachments/assets/6f86d94b-ec3a-439f-b303-e689683a27b7" /># Finger-Press
 
 ### Cuantificación de fuerza e individuación digital en rehabilitación de mano post-ACV
 
